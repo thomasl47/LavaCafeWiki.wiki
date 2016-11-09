@@ -2,5 +2,6 @@
 
 ## Programming
   * [Programming](https://github.com/thomasl47/LavaCafeWiki/blob/master/programming/Home.md)
+
 ## Fun
   * [Travel](https://github.com/thomasl47/LavaCafeWiki/blob/master/travel/Home.md)
